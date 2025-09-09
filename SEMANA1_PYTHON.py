@@ -12,4 +12,18 @@ def ejer1():
             print("Suma: ",(num1 + num2));
             print("Resta: ",(num1 - num2));
             print("Multplicación:",(num1 * num2));
-            print("División: ", (num1/num2);
+            print("División: ", (num1/num2)
+import math
+def ejer4():
+    num=float(input("INGRESE NUMERO DECIMAL: "))
+    raiz = math.sqrt(num)
+    redo = round(num,2)
+    cubo = math.pow(num,3)
+    cubica = num ** (1/3)
+
+    print("RAIZ CUADRADA: ",raiz)
+    print("REDONDEADO: ",redo)
+    print("al cubo: ",cubo)
+    print("raiz cubica",cubica)
+
+ejer4()

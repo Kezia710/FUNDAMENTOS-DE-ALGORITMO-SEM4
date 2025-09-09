@@ -10,7 +10,7 @@ namespace SEMANA1
     {
         static void Main(string[] args)
         {
-            ejer3();
+            ejer4();
             Console.ReadKey(); //detenimiento de consola
         }
 
@@ -51,6 +51,18 @@ namespace SEMANA1
 
         static void ejer4()
         {
+            Console.WriteLine("INGRESE UN NUMERO DECIMAL: ");
+            double num = double.Parse(Console.ReadLine());
+
+            double raiz = Math.Sqrt(num);
+            double redo = Math.Round(num, 2);
+            double cubo = Math.Pow(num, 3);
+            double cubica = Math.Pow(num,1/3d);
+
+            Console.WriteLine("RAIZ CUADRADA: " + raiz);
+            Console.WriteLine("REDONDEADO: " + redo);
+            Console.WriteLine("ELEVADO A 3: " + cubo);
+            Console.WriteLine("RAIZ CUBICA: " + cubica);
 
         }
 
